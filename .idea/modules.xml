@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/auth-app-backend.iml" filepath="$PROJECT_DIR$/.idea/auth-app-backend.iml" />
+      <module fileurl="file://$PROJECT_DIR$/auth-app-backend/auth-app-backend.iml" filepath="$PROJECT_DIR$/auth-app-backend/auth-app-backend.iml" />
     </modules>
   </component>
 </project>
