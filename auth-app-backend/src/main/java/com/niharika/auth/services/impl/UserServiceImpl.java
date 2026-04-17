@@ -1,4 +1,4 @@
-package com.niharika.auth.services;
+package com.niharika.auth.services.impl;
 
 import com.niharika.auth.dtos.UserDto;
 import com.niharika.auth.entities.Provider;
@@ -6,19 +6,18 @@ import com.niharika.auth.entities.User;
 import com.niharika.auth.exceptions.ResourceNotFoundException;
 import com.niharika.auth.helpers.UserHelper;
 import com.niharika.auth.repositories.UserRepository;
+import com.niharika.auth.services.UserService;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.nio.file.ReadOnlyFileSystemException;
 import java.time.Instant;
 import java.util.UUID;
-import java.util.stream.Stream;
 
 @Service
 @RequiredArgsConstructor
-public class UserServiceImpl implements  UserService{
+public class UserServiceImpl implements UserService {
 
     private final UserRepository userRepository;
     private final ModelMapper modelMapper;
